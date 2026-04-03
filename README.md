@@ -1,6 +1,6 @@
 # House Price Prediction with Machine Learning Ensemble
 
-A complete **GitHub-ready machine learning project** for predicting house sale prices using the Kaggle **House Prices: Advanced Regression Techniques** dataset.
+A complete **machine learning project** for predicting house sale prices using the Kaggle **House Prices: Advanced Regression Techniques** dataset.
 
 This project:
 - downloads data from Kaggle,
@@ -140,12 +140,4 @@ git push -u origin main
 - This keeps the repository lightweight and reproducible.
 - After download, the files stay inside `data/` locally.
 
-## Recommended Repository Name
 
-```text
-house-price-prediction-ensemble
-```
-
-## Author
-
-Created as a complete GitHub-ready machine learning project for house price prediction.
